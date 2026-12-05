@@ -7,7 +7,7 @@
 
 ## 一分鐘版本
 
-過去半年獨立設計並交付了一組互相咬合的 AI 工程系統。
+2026 年起獨立設計並交付了一組互相咬合的 AI 工程系統。
 
 **這組系統由我一個人開發，但機制全部照團隊規格。**契約邊界、code review、五段稽核鏈、
 機器強制的閘門，它們存在的理由都是同一句話：**不要依賴任何人記得**。
@@ -76,7 +76,7 @@ pip install -r requirements.txt && python scripts/eval.py
 |---|---|---|---|---|
 | [03](projects/03-window-computer-use.md) | **Window Computer Use** | C# · .NET 8 · UIA · WGC | 鎖定單一視窗的 Computer Use，不碰你的滑鼠鍵盤 | 個人時間與設備；依職務發明條款認定 |
 | [05](projects/05-legacy-toolchain-modernization.md) | **Legacy 工具鏈現代化** | TypeScript · C++ · DAP | 20 年前的建置鏈，接上今天的 IDE 與 AI | 職務中開發，著作權屬雇主 |
-| [06](projects/06-ai-enablement.md) | **團隊 AI 導入** | — | 帶零基礎團隊從 0 開始用 AI，通關制而非期程制 | 職務中開發，教材著作權屬雇主 |
+| [06](projects/06-ai-enablement.md) | **團隊 AI 導入** | — | 帶零基礎 QA 團隊從認識 AI 學到 Agent Skill、MCP | 職務中開發，教材著作權屬雇主 |
 
 每份文件的結構固定：**解什麼問題 → 架構 → 難題與解法 → 成果**。
 「難題與解法」是重點，其他章節是為了讓那一節有脈絡。

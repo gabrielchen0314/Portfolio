@@ -2,7 +2,7 @@
 
 > **讓 AI CLI 以低權限帳號、非互動方式在背景安全執行任務。**
 > Python · SQLite (WAL) · Discord.py · Windows API (LogonUser / Job Object)
-> 2026-07 起，Phase 1B 完成｜528 tests passed
+> 2026-07 起，Phase 1B 完成｜<!--m:remote_ai_task_platform.tests_passed-->721<!--/m--> tests passed
 
 ---
 
@@ -188,7 +188,7 @@ out_of_process + is_readonly:true + requires_llm:true + allowed_cli:[...]
 
 | 指標 | 數值 | 量測日 |
 |---|---|---|
-| 測試 | 528 passed | 2026-08-07 |
+| 測試 | <!--m:remote_ai_task_platform.tests_passed-->721<!--/m--> passed | 2026-10-23 |
 | 稽核鏈 | 五段完整閉合，`request_id` 貫穿 | 2026-07-30 實跑 |
 | 同儕審查 | 多輪 APPROVED（部署決策 4 輪、狀態儲存 2 輪、實作審查 4 輪） | — |
 | 安全守衛實機複驗 | nonce 重放 → 403；無 token → 403 | 2026-07-30 |

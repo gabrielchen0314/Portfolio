@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | [03](03-window-computer-use.md) | Window Computer Use | 2026-07 ~ 凍結 | C# · .NET 8 · UI Automation · Windows Graphics Capture | <!--m:window_computer_use.loc-->15,800<!--/m--> LOC · <!--m:window_computer_use.tools-->15<!--/m--> MCP tools | 個人時間與設備；依職務發明條款認定 |
 | [05](05-legacy-toolchain-modernization.md) | Legacy 工具鏈現代化 | 2026-05 ~ | TypeScript · C++ · DAP · VS Code Extension API | VS2003 + UE2 全鏈打通 | 職務中開發，屬雇主 |
-| [06](06-ai-enablement.md) | 團隊 AI 導入 | 2026-07 ~ | — | 六階段通關制 | 職務中開發，教材屬雇主 |
+| [06](06-ai-enablement.md) | 團隊 AI 導入 | 2026-07 ~ | — | 循序教學課程（早期為六階段通關制） | 職務中開發，教材屬雇主 |
 | [08](08-mobile-companion-relay.md) | 手機伴隨 App 與中繼伺服器 | 2023-08 ~ 2023-12 | Unity · Lua · C#（WinForm）· TCP | App 283 / 1,044 提交 · 中繼 143 / 172 提交 · 雙平台上架 | 職務中開發，屬雇主 |
 | [09](09-unity-ui-framework.md) | 手遊 MMO 的 UI 框架與資料層 | 2022-07 ~ 2026-07 | Unity · C# · Lua（toLua）· Addressables | 2,383 提交 · UI 管理器初版作者 | 職務中開發，屬雇主 |
 

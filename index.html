@@ -290,7 +290,7 @@ footer.page b{color:var(--ink); font-weight:600;}
   </div>
 
   <p class="thesis fade">在 <em>legacy 環境</em>裡做 <em>AI 系統工程</em>。</p>
-  <p class="intro fade">白天維護二十年歷史的 MMORPG 端遊。伺服器是 Delphi，客戶端是 C++ 跟 UE2，原始碼還是 BIG5 編碼，建置鏈停在 VS2003。另外還有一條 Unity 加 Lua 的手遊，UI 框架的地基是我打的；也從零做過一個手機 App 加中繼伺服器的產品，兩端都自己寫，做到雙平台上架。晚上用自己的時間交付了一組 AI 系統：RAG 知識庫、MCP 工具面、低權限任務執行平台，還有一個不碰實體鍵鼠的 Computer Use 工具。<strong>這兩件事單獨都有人做，交集的人很少。</strong>而多數企業真正需要導入 AI 的地方，剛好就是那些不能重寫的舊系統。</p>
+  <p class="intro fade">白天維護二十年歷史的 MMORPG 端遊。伺服器是 Delphi，客戶端是 C++ 跟 UE2，原始碼還是 BIG5 編碼，建置鏈停在 VS2003。另外還有一條 Unity 加 Lua 的手遊，UI 框架的地基是我打的；也做過一個手機 App 加中繼伺服器的產品：App 從零寫起，提交數是專案第一；中繼則是在公司既有的登入閘道上擴充，做到雙平台上架。晚上用自己的時間交付了一組 AI 系統：RAG 知識庫、MCP 工具面、低權限任務執行平台，還有一個不碰實體鍵鼠的 Computer Use 工具。<strong>這兩件事單獨都有人做，交集的人很少。</strong>而多數企業真正需要導入 AI 的地方，剛好就是那些不能重寫的舊系統。</p>
 
   <div class="readout fade">
     <div class="cell"><span class="k">最大專案的測試數</span><span class="v"><!--m:ai_memory_vault.tests_passed-->3,999<!--/m--><small>／<!--m:ai_memory_vault.version-->v5.2.1<!--/m--></small></span></div>
@@ -338,10 +338,10 @@ footer.page b{color:var(--ink); font-weight:600;}
           <li>維護多條 MMORPG 產品線的伺服器與客戶端：<b>Delphi / Pascal 伺服器</b>、<b>C++ / UE2 客戶端</b>、<b>Unity + Lua</b> 手遊，含台港與中國多地版本</li>
           <li>建置鏈現代化：自行開發 VS Code Extension，把 <b>VS.NET 2003 + UE2</b> 的專案接上現代 IDE，並<b>自行實作 UnrealScript 的 Debug Adapter</b>（往引擎 C++ 注入 DAP server）</li>
           <li>導入 AI 輔助開發流程：解決 legacy 專案（BIG5 編碼）被 AI 工具寫壞的根本問題，並建立自動化的守門機制</li>
-          <li>帶領<b>零基礎、不寫程式的 QA 團隊導入 AI</b>：設計六階段通關制路線圖與可直接開課的教學講義</li>
-          <li><b>技術組長</b>：起初帶 10 人，後為 4 人</li>
-          <li>手遊 UI 框架與資料層（Unity + C# + toLua，2022–2026）：<b>UI 管理器初版作者</b>，2,383 筆提交、專案第 3；部分元件被抽進公司 Unity 專案範本</li>
-          <li>從零開發手機伴隨 App 與中繼伺服器（2023）：<b>App 與中繼兩端主寫</b>，處理斷線語意、重複登入、BIG5 解碼與儲值轉送，雙平台上架</li>
+          <li>帶<b>零基礎、不寫程式的 QA 團隊學 AI</b>：自己開課，從認識 AI 開始，一路教到 Agent Skill、MCP 等進階觀念</li>
+          <li><b>技術組長</b>：到職約半年後（2021）開始擔任，最多帶 10 人；公司人力調整後，目前帶 4 人</li>
+          <li>手遊 UI 框架與資料層（Unity + C# + toLua，2022–2026）：<b>UI 管理器初版作者</b>，個人提交 2,383 筆，在專案作者中排第 3；部分元件被抽進公司 Unity 專案範本</li>
+          <li>手機伴隨 App 與中繼伺服器（2023）：<b>App 從零開發，提交數專案第一</b>（1,044 筆中 283 筆）；中繼沿用公司既有的登入閘道骨架，轉送、連線對照、斷線處理與儲值轉送由我加上（172 筆中 143 筆）。雙平台上架</li>
           <li>Delphi 遊戲伺服器穩定性分析（2026）：42 個資料主題、8 個高風險狀態機、10 張驗證卡</li>
         </ul>
       </div>
@@ -491,22 +491,22 @@ footer.page b{color:var(--ink); font-weight:600;}
     <article class="row">
       <div>
         <h3 class="name">團隊 AI 能力養成 <span class="tag">課程設計</span></h3>
-        <p>帶零基礎、不寫程式的團隊從 0 開始。最重要的決定是把 12 週期程改成六階段通關制，因為對零基礎的人來說，時間表比能力門檻更容易讓人放棄。<b>六階段路線圖與六份可直接開課的講義已完成，正在逐階段落地。</b></p>
+        <p>帶零基礎、不寫程式的 QA 團隊從 0 開始。現在是一門循序的教學課程：從認識 AI 開始，一路教到 Agent Skill、MCP 這些進階觀念。<b>切入點不是教他們寫程式，是先看他們每天哪一件重複的事可以交出去，再談工具。</b></p>
         <div class="story">
-          <span class="lbl">設計決定 · 通關制，以及它帶來的新風險</span>
+          <span class="lbl">設計決定 · 先談工作，再談工具</span>
           <dl>
-            <dt>判斷</dt><dd><b>對零基礎的人來說，時間表比能力門檻更容易讓人放棄</b>。一個落後於進度的人會覺得自己失敗了，一個還沒通關的人只是還在路上。</dd>
-            <dt>設計</dt><dd>把初版的 12 週期程改成六階段通關制。</dd>
-            <dt>先補的洞</dt><dd><b>拿掉期限會產生新風險：通關條件會被放水</b>。所以同時補上「由主管憑實物認定」，並把「誰來認定通關」列為必須由團隊拍板、不可由講師或 AI 代決的項目。</dd>
+            <dt>判斷</dt><dd>對不寫程式的人來說，「AI 能寫程式」跟他們無關。<b>真正相關的是自己手上的工作</b>，所以每一堂都從他們的實際流程出發。</dd>
+            <dt>驗收</dt><dd>講義的標準不是「內容正確」，是<b>講師拿著就能開課</b>：附現場示範腳本與預期結果、常見誤解與回應方式。</dd>
+            <dt>早期版本</dt><dd>第一版是 12 週期程，後來改成六階段通關制，由主管憑實物認定通關。現在收斂成純教學課程，通關制當時的設計紀錄保留在專案文件裡。</dd>
           </dl>
         </div>
         <div class="chips">
-          <span class="chip">講義驗收標準不是「內容正確」，是「拿著就能開課」</span>
           <span class="chip">需要組織決策的部分，要明確標記它是空的</span>
+          <span class="chip">用走不同路徑的工具驗證，等於沒驗證</span>
         </div>
         <p style="font-family:var(--mono); font-size:11.5px; color:var(--muted); margin:10px 0 0;">⚖️ 職務中開發，教材著作權屬雇主</p>
       </div>
-      <div class="metric"><b>6</b>階段 · 通關制</div>
+      <div class="metric"><b>課程</b>認識 AI → MCP</div>
     </article>
   </div>
 </section>
@@ -520,7 +520,7 @@ footer.page b{color:var(--ink); font-weight:600;}
     <article class="row">
       <div>
         <h3 class="name">手機伴隨 App ＋ 中繼伺服器 <span class="tag">Unity · Lua · C# · TCP</span></h3>
-        <p>讓玩家用手機登入營運多年的 PC 端遊帳號，查看角色並儲值。遊戲伺服器只認 PC 客戶端，所以中間寫了一台中繼：連線對照、斷線自動重連、重複登入檢查、儲值轉送。<b>一個 App 殼承載兩款遊戲</b>，切換時動態載入與卸載各自的 Lua 模組。</p>
+        <p>讓玩家用手機登入營運多年的 PC 端遊帳號，查看角色並儲值。遊戲伺服器只認 PC 客戶端，所以中間架了一台中繼。骨架沿用公司既有的登入閘道，連線對照、斷線處理、重複登入檢查、儲值轉送是我加上去的。<b>一個 App 殼承載兩款遊戲</b>，切換時動態載入與卸載各自的 Lua 模組。</p>
         <div class="story">
           <span class="lbl">設計決定 · 由中繼翻譯斷線語意</span>
           <dl>
@@ -534,7 +534,7 @@ footer.page b{color:var(--ink); font-weight:600;}
         </div>
         <p style="font-family:var(--mono); font-size:11.5px; color:var(--muted); margin:10px 0 0;">⚖️ 職務中開發，著作權屬雇主</p>
       </div>
-      <div class="metric"><b>2 端</b>主寫 · 雙平台上架</div>
+      <div class="metric"><b>第 1</b>App 提交數 · 雙平台上架</div>
     </article>
 
     <article class="row">
@@ -555,7 +555,7 @@ footer.page b{color:var(--ink); font-weight:600;}
         </div>
         <p style="font-family:var(--mono); font-size:11.5px; color:var(--muted); margin:10px 0 0;">⚖️ 職務中開發，著作權屬雇主</p>
       </div>
-      <div class="metric"><b>2,383</b>提交 · 專案第 3</div>
+      <div class="metric"><b>2,383</b>個人提交 · 作者第 3</div>
     </article>
   </div>
 </section>
